@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="description" content="KFC — маззаи нотакрор. Меню, пешниҳодҳо ва фармоиши онлайн.">
+  <title>KFC — Finger Lickin' Good</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="KFC home"><span class="brand-mark">KFC</span><span class="brand-line">IT'S FINGER<br>LICKIN' GOOD</span></a>
+    <nav class="nav" id="nav">
+      <a href="#menu">Меню</a><a href="#offers">Пешниҳодҳо</a><a href="#story">Ҳикояи мо</a>
+    </nav>
+    <div class="header-actions"><a class="location" href="#order">📍 Хуҷанд</a><a class="order-btn" href="#menu">Фармоиш <span>↗</span></a></div>
+    <button class="burger" id="burger" aria-label="Кушодани меню"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> МАЗЗАЕ, КИ ФАРОМӮШ НАМЕШАВАД</div>
+        <h1>ИН ТАНҲО<br>ТАЪОМ НЕСТ.<br><em>ИН KFC АСТ.</em></h1>
+        <p class="hero-desc">Қирмиз, болаззат ва бо муҳаббат омодашуда. Лаҳзаҳои хубро бо таъми дӯстдоштаатон ҷашн гиред.</p>
+        <div class="hero-actions"><a class="btn-primary" href="#menu">Менюро бинед <span>↗</span></a><a class="text-link" href="#story">Бештар фаҳмед <span>→</span></a></div>
+        <div class="hero-meta"><div class="avatars"><span>🍗</span><span>🍟</span><span>🥤</span></div><div><strong>ҲАР ЛАҲЗА — БОЛАЗЗАТ</strong><small>Таъми дӯстдошта, кайфияти олӣ</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="red-disc"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-tag tag-top">11 МАҲСУЛОТИ<br>МАХФӢ</div>
+        <img class="hero-food" src="https://images.unsplash.com/photo-1626645279628-9c6f4f7f5c6d?auto=format&fit=crop&w=1100&q=90" alt="Сабади мурғи бирён" onerror="this.src='https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1100&q=90'">
+        <div class="hero-tag tag-bottom"><span>★ ★ ★ ★ ★</span><br>МАЗЗАИ АСЛӢ</div>
+        <div class="floating-chip">CRISPY<br><b>& JUICY</b></div>
+      </div>
+      <div class="scroll-cue"><span></span> ПОЁНТАР</div>
+      <div class="hero-index">01 <i></i> 03</div>
+    </section>
+
+    <section class="ticker" aria-label="KFC"><div class="ticker-track"><span>CRISPY. JUICY. DELICIOUS.</span><b>✳</b><span>ТАЪМИ ҲАҚИҚӢ</span><b>✳</b><span>FINGER LICKIN' GOOD</span><b>✳</b><span>CRISPY. JUICY. DELICIOUS.</span><b>✳</b></div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-head reveal"><div><div class="eyebrow dark"><span class="eyebrow-dot"></span> ИНТИХОБИ ШУМО</div><h2>МЕНЮИ <em>МАЗЗАДОР</em></h2></div><p>Аз классикаи дӯстдошта то комбоҳои серғизо — барои ҳар иштиҳо чизе ҳаст.</p></div>
+      <div class="filter-row reveal"><button class="filter active" data-filter="all">Ҳама</button><button class="filter" data-filter="chicken">Мурғ</button><button class="filter" data-filter="burger">Бургер</button><button class="filter" data-filter="combo">Комбо</button></div>
+      <div class="menu-grid">
+        <article class="food-card reveal" data-category="chicken"><div class="food-image"><span class="food-label">BESTSELLER</span><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=700&q=85" alt="Мурғи қирмиз"></div><div class="food-info"><div><h3>Hot & Crispy</h3><p>Мурғи тиллоранги қирмиз</p></div><strong>49 сомонӣ</strong></div><button class="add-btn" data-name="Hot & Crispy" data-price="49">+</button></article>
+        <article class="food-card reveal" data-category="burger"><div class="food-image"><span class="food-label">FAN FAVORITE</span><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85" alt="Бургери мурғ"></div><div class="food-info"><div><h3>Zinger Burger</h3><p>Бургер бо мурғи қирмиз</p></div><strong>39 сомонӣ</strong></div><button class="add-btn" data-name="Zinger Burger" data-price="39">+</button></article>
+        <article class="food-card reveal" data-category="combo"><div class="food-image"><span class="food-label">GOOD DEAL</span><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85" alt="Картошкаи фри"></div><div class="food-info"><div><h3>Big Box</h3><p>Мурғ, фри ва нӯшокӣ</p></div><strong>69 сомонӣ</strong></div><button class="add-btn" data-name="Big Box" data-price="69">+</button></article>
+      </div>
+      <div class="menu-bottom"><span>МАЗЗАИ БЕҲТАРИН — ҲАР РӮЗ</span><a href="#order">Фармоиши худро оғоз кунед ↗</a></div>
+    </section>
+
+    <section class="offer-section" id="offers">
+      <div class="offer-image"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1100&q=90" alt="Чикен ва картошка"></div>
+      <div class="offer-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> ПЕШНИҲОДИ МАХСУС</div><h2>БЕШТАР<br>МАЗЗА. <em>КАМТАР</em><br>ХАРҶ.</h2><p>Бо дӯстону наздикон якҷоя лаззат баред. Комбоҳои махсус барои лаҳзаҳои фаромӯшнашаванда.</p><a class="btn-light" href="#menu">ИНТИХОБ КУНЕД <span>↗</span></a><div class="offer-stamp">KFC<br><small>GOOD FOOD</small></div></div>
+    </section>
+
+    <section class="story-section section" id="story"><div class="story-number">1952</div><div class="story-content reveal"><div class="eyebrow dark"><span class="eyebrow-dot"></span> СИРРИ МАЗЗА</div><h2>ТАЪМИ АСЛӢ.<br><em>АНЪАНАИ БУЗУРГ.</em></h2><p>Мо бовар дорем, ки ғизои хуб одамонро ба ҳам меорад. Ҳар луқма бояд қирмиз, болаззат ва хотирмон бошад.</p><a class="text-link dark-link" href="#order">Лаҳзаи худро созед <span>→</span></a></div><div class="story-side"><div class="story-circle">11<br><small>HERBS<br>& SPICES</small></div><span>СИРРИ ТАЪМИ ДОСТОНИИ МО</span></div></section>
+
+    <section class="order-section" id="order"><div class="order-inner"><div><div class="eyebrow"><span class="eyebrow-dot"></span> ОМОДАЕД?</div><h2>ГУРУСНАГӢ<br><em>ИНТИЗОР НАМЕШАВАД.</em></h2><p>Интихоб кунед, илова намоед ва фармоиши худро ба осонӣ омода кунед.</p></div><div class="cart-panel"><div class="cart-title"><span>САБАДИ ШУМО</span><span class="cart-count" id="cartCount">0</span></div><div id="cartItems" class="cart-items">Ҳоло сабад холӣ аст. Аз меню чизе интихоб кунед.</div><div class="cart-total"><span>ҲАМАГӢ</span><strong id="cartTotal">0 сомонӣ</strong></div><button class="btn-primary checkout" id="checkout">ФАРМОИШ ДОДАН <span>↗</span></button><small class="demo-note">Намоиши демо — пардохт ва расонидан фаъол нест.</small></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">KFC</span><span class="brand-line">IT'S FINGER<br>LICKIN' GOOD</span></a><span>© 2026 KFC-inspired concept. Лоиҳаи намоишӣ.</span><a href="#top">БА БОЛО ↑</a></footer>
+  <div class="toast" id="toast">Ба сабад илова шуд ✓</div>
+  <script src="script.js"></script>
+</body>
+</html>
